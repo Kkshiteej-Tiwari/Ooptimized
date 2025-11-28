@@ -1,0 +1,22 @@
+[ {
+  "id" : 1,
+  "senderWalletId" : null,
+  "receiverWalletId" : 1,
+  "amount" : 1000,
+  "type" : "DEPOSIT",
+  "status" : "SUCCESS"
+}, {
+  "id" : 2,
+  "senderWalletId" : 1,
+  "receiverWalletId" : null,
+  "amount" : 2000,
+  "type" : "WITHDRAWAL",
+  "status" : "FAILED"
+}, {
+  "id" : 3,
+  "senderWalletId" : 1,
+  "receiverWalletId" : null,
+  "amount" : 200,
+  "type" : "WITHDRAWAL",
+  "status" : "SUCCESS"
+} ]

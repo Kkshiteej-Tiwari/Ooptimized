@@ -1,0 +1,9 @@
+[ {
+  "id" : 1,
+  "username" : "laksh",
+  "email" : "laksh@gmail.com",
+  "password" : "laksh123",
+  "role" : "USER",
+  "balance" : 800,
+  "walletCode" : "WAL-19AA5E30"
+} ]
